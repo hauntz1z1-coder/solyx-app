@@ -1,18 +1,18 @@
 {
-  "version": "1.0.46",
-  "file": "web-1.0.46.zip",
-  "size": 9440582,
-  "sha256": "759daa45b223498a0426bc9d67b363c38630f1612efe04bc7e4ffd0a849fc10b",
-  "signature": "j47UKrUjQGSLnMdw6b3+l38E5Y+5OPPaoYcle3AD7PdvFkge8SsGrrG0tYKvz3kNvG15dhSA/UbYm66EHDtxDw==",
-  "notes": "Moderadores da plataforma: painel de moderação, suspensão de até 7 dias com motivo e registro de ações para a equipe",
+  "version": "1.0.47",
+  "file": "web-1.0.47.zip",
+  "size": 9440585,
+  "sha256": "780d3c3a4e4c20a49e6c29351be39f4b6fec02f4156d33a5c7f1e080c5aae734",
+  "signature": "Ez5ARQAA86HKmY0AnHNJGMkjQGwT5777oy/mf3ZPp6oK1/LzMkRcVyP54q16HKY8FHCwJGn3gRAo+04FpMjSAQ==",
+  "notes": "Segurança do app: links só abrem no navegador se forem sites e as ferramentas de desenvolvedor ficam fechadas",
   "minShell": "1.0.3",
   "shellUrl": "https://github.com/hauntz1z1-coder/solyx-app/releases/latest/download/Solyx-Chat.exe",
   "shell": {
-    "version": "1.0.39",
-    "size": 118927632,
-    "sha256": "4da94fb301fa00ae2271dc2d8b21c26991a2c3be7a595f2a7becdb9ee27a97a7",
-    "url": "https://github.com/hauntz1z1-coder/solyx-app/releases/download/v1.0.39/Solyx-Chat.exe",
-    "signature": "pywRqqB5c+ael18CIhDOHqHwE+BWIjZyGO2kEZmyJ01E799+KZ9YHzvx+Hp7vfNKSLtR/s4YhutT04+JWMTDBA=="
+    "version": "1.0.47",
+    "size": 118932929,
+    "sha256": "4f323895fcc4010013a389d4c2642977abfda101d2dedfa4bf5ea6693448951c",
+    "url": "https://github.com/hauntz1z1-coder/solyx-app/releases/download/v1.0.47/Solyx-Chat.exe",
+    "signature": "IonCtdA2Abt3YzL3S41kKwx50/SitfK7AP+wg8H6ML7Ze+6tqKPq3QmmIF42g4uLrYJODfm9wyth+nNW2EqIBw=="
   },
-  "publishedAt": "2026-12-03T15:51:35.982Z"
+  "publishedAt": "2026-12-03T16:12:20.641Z"
 }
