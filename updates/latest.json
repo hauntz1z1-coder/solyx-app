@@ -1,10 +1,10 @@
 {
-  "version": "1.0.47",
-  "file": "web-1.0.47.zip",
-  "size": 9440585,
-  "sha256": "780d3c3a4e4c20a49e6c29351be39f4b6fec02f4156d33a5c7f1e080c5aae734",
-  "signature": "Ez5ARQAA86HKmY0AnHNJGMkjQGwT5777oy/mf3ZPp6oK1/LzMkRcVyP54q16HKY8FHCwJGn3gRAo+04FpMjSAQ==",
-  "notes": "Segurança do app: links só abrem no navegador se forem sites e as ferramentas de desenvolvedor ficam fechadas",
+  "version": "1.0.48",
+  "file": "web-1.0.48.zip",
+  "size": 9441002,
+  "sha256": "903d7eb9ff21de61dd483ae71866a95557b4aed7fb801e176bd9d35d4b7a98ff",
+  "signature": "jZoViHPM/wC6P7P8wwx63ypDY9ubgvCaJf7UT1TtNoPMhw8gPzF2Zx18UYnJLYSuQzIsNlMVTCglwzoRb2/nDw==",
+  "notes": "Dá para fechar uma conversa direta pelo X na lista: ela some só para você e volta quando chega mensagem nova. A equipe do SOLYX pode apagar qualquer mensagem.",
   "minShell": "1.0.3",
   "shellUrl": "https://github.com/hauntz1z1-coder/solyx-app/releases/latest/download/Solyx-Chat.exe",
   "shell": {
@@ -14,5 +14,5 @@
     "url": "https://github.com/hauntz1z1-coder/solyx-app/releases/download/v1.0.47/Solyx-Chat.exe",
     "signature": "IonCtdA2Abt3YzL3S41kKwx50/SitfK7AP+wg8H6ML7Ze+6tqKPq3QmmIF42g4uLrYJODfm9wyth+nNW2EqIBw=="
   },
-  "publishedAt": "2026-12-03T16:12:20.641Z"
+  "publishedAt": "2026-12-13T16:28:25.661Z"
 }
